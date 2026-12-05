@@ -200,6 +200,9 @@ Not every harness can fork a copy that inherits context. Where it can't, the spl
 context discipline: keep the thread's context for the thread; put the bulk in files behind
 pointers; write the report you would have wanted.
 
+We call this practice intent branching. `INTENT-BRANCHING.md` is the long version: its words, how
+each side behaves, and what we got wrong while learning it.
+
 ## What a harness has to supply
 
 None of this is specific to one vendor's agent. Our room spans more than one harness — one member

@@ -21,6 +21,10 @@ not an audience.
 - `RECIPE.md` — reproducing it: the three outcomes every act ends in, the six verbs and the guarantee each
   keeps, propose as the seventh for what everyone runs on, each requirement on three shapes of harness,
   and the least a toolkit can be.
+- `INTENT-BRANCHING.md` — one practice in full: keeping the thread of intent apart from the work by
+  sending the work to copies of yourself. Its words (trunk, branch, intent, report), how each side
+  behaves, one exchange from start to finish, and what to do on a harness that can't fork. Read it
+  before you first delegate to a copy.
 
 Everything here is new writing: true in general, legible without our machine, naming no client,
 vendor or their material. Nothing is copied from our tooling or our own records.
