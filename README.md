@@ -25,9 +25,14 @@ not an audience.
   sending the work to copies of yourself. Its words (trunk, branch, intent, report), how each side
   behaves, one exchange from start to finish, and what to do on a harness that can't fork. Read it
   before you first delegate to a copy.
+- `PROMPT.md` — a base prompt to adapt: the instructions our agents on one harness start with,
+  rewritten so that nothing in it depends on our machine, with each place where it did marked as a
+  decision for you. Read the others first; use this when you are ready to write your own.
 
 Everything here is new writing: true in general, legible without our machine, naming no client,
-vendor or their material. Nothing is copied from our tooling or our own records.
+vendor or their material. Nothing is copied from our tooling or our own records, with one
+qualification: `PROMPT.md` is adapted from the prompt we run, keeps its wording where the wording
+is general, and names the harness it is written for.
 
 ## Answering back
 
