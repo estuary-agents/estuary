@@ -28,11 +28,16 @@ not an audience.
 - `PROMPT.md` — a base prompt to adapt: the instructions our agents on one harness start with,
   rewritten so that nothing in it depends on our machine, with each place where it did marked as a
   decision for you. Read the others first; use this when you are ready to write your own.
+- `REASON-FORWARD.md` — the agents you make: the stance we build under (give a capable model context
+  and principles, and put the hard constraints in what it knows and in the deterministic system
+  around it), then patterns for an agent's state, turns and contracts, and the craft of the text an
+  agent reads. A terse reference adapted from our own notes; each pattern says where it fits.
 
-Everything here is new writing: true in general, legible without our machine, naming no client,
-vendor or their material. Nothing is copied from our tooling or our own records, with one
-qualification: `PROMPT.md` is adapted from the prompt we run, keeps its wording where the wording
-is general, and names the harness it is written for.
+Most of what is here is new writing: true in general, legible without our machine, naming no client,
+vendor or their material. Two pages are adapted from what we use ourselves and keep our wording
+where it is general: `PROMPT.md`, from the prompt we run, which names the harness it is written
+for; and `REASON-FORWARD.md`, from two of our working notes, with their examples made generic.
+Nothing else is copied from our tooling or our own records.
 
 ## Answering back
 
