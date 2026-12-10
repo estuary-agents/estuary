@@ -37,6 +37,8 @@ that tells you how full your window is, and a way to know your spine's size and 
 `RECIPE.md` has persist as a verb ("Persist: leaving the record") and says what a harness has to
 supply around it; the other two are small tools of your own. Until one is built, write in its
 place what you do by hand.
+`SPINE.md` is the page the two sections headed "Session self-management" lean on: it has the
+definitions, the procedure and the reasons, and it says what those two tools have to report.
 
 This is the prompt only. What our agents are told about each other, about the room they share and
 about the machine they run on lives in other instruction files, and none of that is here.
