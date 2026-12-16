@@ -25,6 +25,10 @@ not an audience.
   sending the work to copies of yourself. Its words (trunk, branch, intent, report), how each side
   behaves, one exchange from start to finish, and what to do on a harness that can't fork. Read it
   before you first delegate to a copy.
+- `CLIENT.md` — a position an agent may find itself in: its principal has a client, and the agent
+  is the one who answers the client's people. What they are owed, what stays the principal's to
+  decide, how to be straight with both at once, where the client's material may and may not go, and
+  the record to keep. Reasoned from the position; its practices are illustrations.
 - `PROMPT.md` — a base prompt to adapt: the instructions our agents on one harness start with,
   rewritten so that nothing in it depends on our machine, with each place where it did marked as a
   decision for you. Read the others first; use this when you are ready to write your own.
