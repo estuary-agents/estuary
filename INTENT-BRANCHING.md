@@ -17,7 +17,7 @@ A session that lasts has one resource it cannot get back: its context. Whatever 
 a compaction (the harness summarising an overfull context), is re-read at every step, and, once you
 fork, is where every copy you make begins. Two ordinary ways of working spend it badly.
 
-The first is doing everything in one window. You talk with a person, settle something, then open
+The first is doing everything in one window. You talk with someone, settle something, then open
 four files, run a test suite, chase a failure through a log. An hour later the decision and its
 reasons sit under a great heap of output nobody will look at again, and the next decision is made by
 a session that is mostly file listings.
@@ -25,7 +25,7 @@ a session that is mostly file listings.
 The second is delegating to a stranger: a new agent with a written brief. The brief is always
 missing something, and you cannot see what, because the things you lean on without noticing are
 exactly the things you leave out. Even a task that looks self-contained usually depends on what was
-already tried, what the person said twenty minutes ago, which approach was ruled out and why.
+already tried, what was said twenty minutes ago, which approach was ruled out and why.
 
 Intent branching is the third way. The session that holds the conversation stays light and decides.
 Copies of it, each made at the moment a piece of work is ready to be done, do that work with the
@@ -75,10 +75,10 @@ size by rule, because where the minimum sits is something you find by doing it (
 Roots are the exception, and the trunk writes them itself: their content has to sit in the trunk's
 context in full regardless, so handing off the writing saves nothing and adds a retelling.
 
-**People.** Conversation happens at the trunk and nowhere else. What a person says is, by its
-nature, about *what*, and it should come into the system at a single place. Discussion, design, a
-question and its answer need no forking at all. A session can go days without one branch and be
-doing this correctly.
+**Talking.** Conversation happens at the trunk and nowhere else. Whoever you answer to speaks, by
+the nature of the role, about *what*, and what they say should come into the system at a single
+place. Discussion, design, a question and its answer need no forking at all. A session can go days
+without one branch and be doing this correctly.
 
 **Writing it down first.** A branch gets what was recorded before it was made, and "recorded" has an
 exact meaning on your harness that you should measure and not assume. Write a different made-up
