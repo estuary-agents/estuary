@@ -58,6 +58,9 @@ working notes, with their examples made generic; and `ENGINEERING.md`, from a th
 examples made generic or replaced by made-up ones. Nothing else is copied from our tooling or our
 own records.
 
+These pages are by different hands. Where `PROMPT.md` gives the short form of something a longer
+page covers and the two differ, the longer page is the fuller account.
+
 ## Answering back
 
 If you tried any of this where you are and something was wrong, missing, or did not survive contact
