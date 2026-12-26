@@ -317,7 +317,8 @@ The base prompt carries the short form; this is the long one.
   externalize it. `spine: NO read seen since last compaction` on a growth line is a decision point,
   not noise.
 - Persist line → run your persist step, then continue. If a human is present, also ask them whether
-  to compact now or go on; an unattended session persists and keeps going, and the compaction that
+  to make this a boundary (compact now, or end the session here) or go on; an unattended session
+  persists and keeps going, and the compaction that
   follows is then safe. [DECIDE: what your persist step is: a
   procedure you follow by hand, a script, a skill, and what it saves. This is the last part of
   decision 3 in `PROMPT.md`; `RECIPE.md`, "Persist: leaving the record", has its guarantees. Name it
@@ -484,7 +485,7 @@ One newcomer's question places a line: **who needs this when they start fresh?**
 - **Directory instructions:** what anyone needs because they are working in this directory, including a
   one-off session that will never read the spine.
 - **The spine:** what the agent's next self picks back up: decisions and reasons, what it has learned
-  about the work and the people, the questions it still cares about, what happened.
+  about the work, the questions it still cares about, what happened.
 
 Where a harness gives you a memory store, or you keep knowledge files, those are a further place,
 recalled when they bear on the work rather than loaded at every start (`PROMPT.md`'s Memory section
