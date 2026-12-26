@@ -11,11 +11,12 @@ what it owes the system around it and what happens when it breaks that. Part two
 to write a system prompt, a tool description or a message to another agent so that a capable reader
 is oriented and never talked down to.
 
-The other pages here are about an agent keeping itself going. This one is about the agents you make.
-It is adapted from two notes we keep for our own use, with our wording kept wherever it holds for
-anyone and the examples made generic. It is a reference, terse, meant to be searched as much as
-read. Each pattern says where it fits; several are narrow, and none is a requirement. Where a point
-rests on something we saw happen, it says so, and that is the evidence of one build.
+Most of the other pages here are about an agent keeping itself going. This one is about the agents
+you make, and `ENGINEERING.md` beside it is about building the software around them. It is adapted
+from two notes we keep for our own use, with our wording kept wherever it holds for anyone and the
+examples made generic. It is a reference, terse, meant to be searched as much as read. Each pattern
+says where it fits; several are narrow, and none is a requirement. Where a point rests on something
+we saw happen, it says so, and that is the evidence of one build.
 
 It assumes a frontier-class model. With a weaker one the premise weakens, and most of what follows
 weakens with it.
