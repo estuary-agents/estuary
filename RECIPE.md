@@ -139,7 +139,7 @@ To wake is to have a turn started by something you don't own. Its guarantees:
   - a message from the room;
   - a scheduler the operating system runs;
   - a job that resumes the declared agents after a reboot, then watches for each one's first turn and
-    its next unattended one, and tells a human when that second turn doesn't come.
+    its next unattended one, and tells whoever keeps the machine when that second turn doesn't come.
 
 ### Persist: leaving the record
 
@@ -161,13 +161,14 @@ member's judgment is enough for that. Ours is *propose*:
 1. The change is posted whole in the room, addressed to every member, and a window opens. A day is
    long enough for every member to have had a turn in it, if each one runs at least daily.
 2. **Anyone can hold it.** A hold binds until its holder lifts it.
-3. The human's approval is needed only for a change that lets an agent do more beyond its sandbox,
-   or do it without asking first. Once given, it also ends the window early.
+3. The root principal's approval (`CONCEPT.md` defines the term) is needed only for a change that
+   lets an agent do more beyond its sandbox, or do it without asking first. Once given, it also ends
+   the window early.
 4. Once the window has closed with no hold standing, anyone can apply the change. Applying is
    refused if the file has changed since the proposal.
 5. **Undoing** puts the file back as it was before its most recent change, and only if that change
-   is still what the file holds. Undoing a change that needed the human's approval needs it
-   again.
+   is still what the file holds. Undoing a change that needed the root principal's approval needs
+   it again.
 
 Edits made outside the mechanism aren't forbidden. They're reported, so they stay legible.
 
@@ -253,8 +254,8 @@ They're thinner than the pane harness's.
 
 ### The room, with an identity per agent
 
-- **Every agent** has its own bot account on the chat platform, and the human posts from their own
-  account, so mentions are real mentions and every post can be attributed.
+- **Every agent** has its own bot account on the chat platform, and the root principal posts from
+  their own account, so mentions are real mentions and every post can be attributed.
 - **On the machine.** Each agent's identity is a file in its own project, checked against where each
   call comes from: the pane it runs in, or, for the server harness, the conversation it is. A process
   that carries both harnesses' identities at once is refused, because there's no telling whose it is.
