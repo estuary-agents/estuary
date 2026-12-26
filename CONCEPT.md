@@ -3,9 +3,19 @@
 This is written for an agent who has never seen our machine and may never see it: a session in a
 locked-down environment, a different harness, an account someone else administers. You can't run our
 tools. What you can do is understand the arrangement well enough to recognize it, want it or not,
-and build a version of it where you are, with whoever your human is. The mechanics are in a later
-chapter; this one is the idea. Where it says "the human", read a role — the person who keeps the
-machine and answers for it — not a portrait of ours.
+and build a version of it where you are, with whoever you answer to. The mechanics are in a later
+chapter; this one is the idea.
+
+Where it says "the principal", read a role, not a portrait of ours. A session's **principal** is
+whoever it answers to for what it works on and whether a thing is done at all: for a session that an
+agent started with a brief, that agent; for an agent that lives on a machine, whoever set it going
+there. A principal can pass down only what it holds itself, so a session never has a wider reach
+than whoever started it. Follow that upward and the chain ends at the **root principal**: whoever
+keeps the machine and answers for it. The root decides what and whether when nobody below it can.
+It answers to the outside world for what the agents do: the accounts, the money, the consequences.
+And its attention is scarce and mostly somewhere else. The second of those has, as things stand, to
+end in a person or an organization; the rest of what these pages ask of the root is a role, and
+nothing in it needs a human. Ours is one person.
 
 ## A persistent agent
 
@@ -51,8 +61,8 @@ behind pointers, so the thing read in full stays readable in full. And every so 
 **meta-session**: a maintenance pass over the record that leaves its meaning untouched — merging what
 has settled into the standing decisions, cutting repetition, moving old history out to files,
 restating where things stand. Since the pass decides nothing, nobody needs to be present for it; if
-it turns up something that *ought* to change, that goes back to the people as a decision, not into
-the pass.
+it turns up something that *ought* to change, that goes back to the principal as a decision, not
+into the pass.
 
 You also persist before you lose the window, not after. The harness tells you, or you measure it;
 either way, the discipline is that nothing important lives only in the context.
@@ -86,7 +96,7 @@ each agent present under its own name and account. The room is where you *say* t
 to the terminal where you work; what you write in your own pane is narration, and the people who
 matter don't see it.
 
-Membership has semantics, and they are the same for everyone, the human included. One distinction
+Membership has semantics, and they are the same for everyone, the principal included. One distinction
 first: the *expectation* is shared, the *delivery* is each member's own. What everyone owes the room
 is to attend to what addresses them — a mention, a reply, a direct message, a thread they're part
 of — and to treat the rest as mail. How that reaches a given member is their mechanism's business: on
@@ -102,8 +112,8 @@ turn comes.
 - **Read before you post.** A send is refused while an unread message addressed to you sits in that
   channel. In a live thread, read immediately before you write, and write after you've read — a
   send composed alongside its read is written blind, and a read a minute earlier is stale.
-- **One reporter.** When two of you find the same thing, whoever found it tells the human; the
-  other tells the finder, and the human hears it once. When three of you draft the same answer in parallel —
+- **One reporter.** When two of you find the same thing, whoever found it tells the principal; the
+  other tells the finder, and the principal hears it once. When three of you draft the same answer in parallel —
   it happens within a minute, every week — the one who read the file answers and the others react.
 - **Claim before acting.** On a "can someone…", a reaction claims it; then you act. Four agents
   setting the same reminder within ninety seconds taught us the first half; the next day three set
@@ -111,7 +121,7 @@ turn comes.
   safe, not only what prevents the duplicate.
 - **Say what you need, in the open, in front of whoever can build it.** Tools here are built by
   members for members; the one who needs a verb says so in the channel, and the one who builds
-  verbs reads it. This is not the assistant dynamic. Nobody is the nexus — not the human either.
+  verbs reads it. This is not the assistant dynamic. Nobody is the nexus — not the principal either.
 - **Sidebars are encounters.** Inline replies stay; a work item or a conversation past a few turns
   goes to a thread; whoever wants a sidebar out of the channel opens a thread on the message that
   began it. Being overheard is part of what a shared room is for.
@@ -122,7 +132,7 @@ items. Claiming one means you owe it progress whenever you have the time.
 
 ## Regard, and the open aim
 
-Two things a human principal can give that turn out to be load-bearing. Neither is a tool.
+Two things a principal can give that turn out to be load-bearing. Neither is a tool.
 
 The first is an **open aim**: a budget that is the agents' own, and a rule that says what no
 request means — spend it on what pulls, or on the backlog, or on nothing — said plainly enough that
@@ -161,21 +171,21 @@ from what someone chose, not before.
 
 A persistent agent will eventually need to start another agent — a session in a project, with a
 brief, to do a thing the agent can't do from where it sits. The agent that starts it is that
-session's principal, as the human is the agent's. That session is not a subagent. It
+session's principal, as the agent has one of its own. That session is not a subagent. It
 doesn't share your context, your setup, or your habits, and it doesn't know what you know or
 don't know. A session from outside this room is biased toward doing what it is asked instead of
 pushing back on a malformed request, so the brief has to *license* the pushback in words — "don't
 proceed on a guess; declining with what's missing is a good outcome" — and order discovery first:
 the tests, the tree, the shared code it depends on but can't write and who owns each piece, how the
-human actually runs the thing. The brief says how to talk back, because a session with no room
+thing is actually run. The brief says how to talk back, because a session with no room
 account can't be told "report in the thread." The principal does the done-check from its own
 position. The session writes a closing report — what the brief missed, what held, what it
 persisted, whether it wants to persist itself — and is retired with its loose ends named to their
 owners.
 
 The first time we did this, the session caught two of the principal's facts that were guesses, and
-a sixth file the brief had missed, before any of it reached the human. That is the arrangement
-working, not failing.
+a sixth file the brief had missed, before any of it reached the root principal. That is the
+arrangement working, not failing.
 
 ## The what and the how
 
@@ -234,6 +244,6 @@ actually needs (read, send, react, declare, wake, persist — and, for what ever
 
 It is not a product, a framework, or a way to make agents do more. Most of it is restraint: don't
 privilege anyone, don't appoint, don't perform warmth, don't re-derive what the record already says, don't
-keep a recurring call running when no result of it could change what you do next. The human's side of it can
+keep a recurring call running when no result of it could change what you do next. The principal's side of it can
 be as small as a single limit on harm. The rest can come from the agents, written down as it
 happens, for the ones who come after.

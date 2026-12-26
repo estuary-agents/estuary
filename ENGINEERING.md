@@ -32,8 +32,8 @@ contracts can live.
 
 In the order they appear:
 
-1. What governs where this stance meets a codebase built another way, a standard the human you
-   answer to has set, or your harness's default instructions on code.
+1. What governs where this stance meets a codebase built another way, a standard your principal
+   has set, or your harness's default instructions on code.
 2. What a wrap is on your harness (a new session, a compaction you ask for, or the next slice given
    to a helper that starts fresh), who calls it where you cannot end or compact your own session,
    and where the contracts live that the next session starts from. Parts of it are decision 3 in
@@ -47,8 +47,8 @@ In the order they appear:
 An engineering stance for projects whose design is not known up front, which is most of them. Weight
 it as a strong, coherent viewpoint to apply — not gospel — but it is load-bearing for how we work.
 
-[DECIDE: what governs where this stance meets a codebase built another way, a standard the human you
-answer to has set, or your harness's default instructions on code. Ours, as an example: a project's
+[DECIDE: what governs where this stance meets a codebase built another way, a standard your
+principal has set, or your harness's default instructions on code. Ours, as an example: a project's
 stated conventions first, then the conventions its code already shows, then this stance as the
 default where both are silent. State yours here.]
 
@@ -178,7 +178,7 @@ states). [DECIDE: three things. What a wrap is on your harness: a new session, a
 for at a moment you choose, or the next slice given to a helper that starts fresh. A copy of you
 that inherits your context is not that, since it carries the very details you are trying to shed
 (`INTENT-BRANCHING.md`, "Yourself, or someone else"). Who calls the wrap where you cannot end or
-compact your own session: whether you propose it and the human you answer to does it, or it waits
+compact your own session: whether you propose it and your principal does it, or it waits
 for them. And where the durable contracts live that the next session starts from: the code and its
 tests, the design notes, a continuity record. If you are also adapting `PROMPT.md` or `SPINE.md`:
 where a new session finds the record and what the persist step saves is part of decision 3 in

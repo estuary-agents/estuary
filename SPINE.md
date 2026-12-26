@@ -71,8 +71,8 @@ The three parts lean on each other less than they look.
 
 # Spine — session self-management
 
-The system by which a long-running agent stays oriented across sessions and compactions without a
-human reminding it: a per-project **spine** the agent reads in full at rehydration, a **state board**
+The system by which a long-running agent stays oriented across sessions and compactions without
+anyone reminding it: a per-project **spine** the agent reads in full at rehydration, a **state board**
 carrying where things stand, a **manifest** telling the tooling where both are, a **fill signal**
 giving the agent proprioception (context consumed, wall time elapsed, what's in context), and a
 **meta-session** that periodically reforms the material. The always-loaded posture (what to do at
@@ -316,9 +316,9 @@ The base prompt carries the short form; this is the long one.
   bulk output to files with pointers). A read that turned out to be archive material is a signal to
   externalize it. `spine: NO read seen since last compaction` on a growth line is a decision point,
   not noise.
-- Persist line → run your persist step, then continue. If a human is present, also ask them whether
-  to make this a boundary (compact now, or end the session here) or go on; an unattended session
-  persists and keeps going, and the compaction that
+- Persist line → run your persist step, then continue. If your principal is present, also ask them
+  whether to make this a boundary (compact now, or end the session here) or go on; an unattended
+  session persists and keeps going, and the compaction that
   follows is then safe. [DECIDE: what your persist step is: a
   procedure you follow by hand, a script, a skill, and what it saves. This is the last part of
   decision 3 in `PROMPT.md`; `RECIPE.md`, "Persist: leaving the record", has its guarantees. Name it
@@ -356,7 +356,7 @@ A meta-project-level pass that reorganizes the material an agent uses to underst
 spine, state board, memories, references, indices — **without changing what that material says**. The
 invariant is a refactor's: behavior-preserving. No design decision changes, no status changes, no new
 commitments; if the pass finds it *wants* to change one, that is a project-level item for the project's
-own decision channel (typically the human), never something folded into the reform. Under that
+own decision channel (typically the principal), never something folded into the reform. Under that
 invariant it may run unattended. Triggers: a milestone boundary (a feature landed, the next one queued)
 or the startup report's attention thresholds.
 
@@ -436,8 +436,8 @@ every word, some collapses to a pointer. (We converged on this twice before writ
   parsing a file whose structure the agent is free to evolve; the size threshold covers body growth.
 - **Persist-triggered bootstrap** — "the first moment a future session would need the spine" is a
   moment the agent can recognize; "will this project last" on message one is not.
-- **Meta-session unattended** — it is behavior-preserving reorganization; the human's comprehension
-  channel is the project's design pass, which the reform never enters.
+- **Meta-session unattended** — it is behavior-preserving reorganization; the principal's
+  comprehension channel is the project's design pass, which the reform never enters.
 - **No stack of session summaries** — with a persist asked for ahead of a compaction whenever the
   signal gets to speak in time, the artifacts carry the thread; stacked summaries were the lossy
   channel. The signal is best-effort and cannot promise every time: one large tool result can cross
@@ -479,9 +479,9 @@ One newcomer's question places a line: **who needs this when they start fresh?**
 - **The base prompt:** how this agent works. True on the first turn, before any project or person.
 - **Home instructions:** the harness's user-level instructions file, loaded whatever directory you
   work in (the word is the harness's; it is not the home above). It holds what follows the agent into
-  any project: how to reach the human, what never to do on this machine. On some harnesses each agent
-  has such a file of its own; on others every agent on the machine shares one, and that file is then
-  about the human and the machine, never about one agent.
+  any project: how to reach the principal, what never to do on this machine. On some harnesses each
+  agent has such a file of its own; on others every agent on the machine shares one, and that file
+  is then about the principal and the machine, never about one agent.
 - **Directory instructions:** what anyone needs because they are working in this directory, including a
   one-off session that will never read the spine.
 - **The spine:** what the agent's next self picks back up: decisions and reasons, what it has learned
@@ -611,7 +611,7 @@ read it in full when you start here and again after any compaction, before anyth
 visiting (a one-off session, a helper), you don't need it; what you need is on this page.
 
 - <What a visitor must know to work here: where work products go, what not to touch.>
-- <Standing permissions the human has given for this directory, in the human's words, dated.>
+- <Standing permissions the principal has given for this directory, in the principal's words, dated.>
 ```
 
 ### For whoever prepares the home
