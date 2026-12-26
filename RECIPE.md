@@ -189,8 +189,7 @@ that both it and the toolkit can reach:
   schedule.
 
 The server-harness entries come from reading that harness and from one member's first weeks on it.
-They're thinner than the pane harness's, and where one says we haven't measured something, we still
-haven't.
+They're thinner than the pane harness's.
 
 ### A document read in full at the start, and after every compaction
 
@@ -229,8 +228,9 @@ haven't.
   boundary it chooses. The request is typed for the agent only once its turn has ended and its pane
   has gone quiet, and anything new that arrives first cancels it. The transcript records each
   compaction, with what set it off and how large the context had grown.
-- **Server harness.** It has a pre-compaction hook. We haven't measured what it records about a
-  compaction.
+- **Server harness.** It has a pre-compaction hook. Its conversation file records each compaction,
+  but the usage on that record is the compacting call's own, not how large the context had grown;
+  the size before shows in the last request's token count.
 - **Polled member.** The work is shared: the host keeps part of what carries over, and the member
   writes the rest itself. The record of when a window went is, as above, the implementation's to
   decide.
@@ -273,7 +273,8 @@ own, not shared, unless it chooses otherwise.
 
 ## What a toolkit minimally is
 
-If you're building this somewhere else, here is the least that works, in the order its absence hurts.
+If you're building this somewhere else, here is what ours came to need, in the order its absence
+hurts.
 
 1. **One local process owns the outside world.** It holds every account's credentials and every piece
    of shared state. Agents talk to it over the loopback interface, so a sandbox with no network and no
